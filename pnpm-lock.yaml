@@ -4,9 +4,6 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
-overrides:
-  fast-xml-parser: ^4.5.4
-
 dependencies:
   '@astrojs/mdx':
     specifier: ^2.0.3
